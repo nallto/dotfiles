@@ -62,6 +62,7 @@ cask "codex"                # OpenAI's terminal-based coding agent
 cask "copilot-cli"          # GitHub Copilot coding agent in the terminal
 cask "ghostty"              # GPU-accelerated terminal emulator
 cask "google-chrome"        # web browser
+cask "rex-app"              # Rex — terminal multiplexer with persistent sessions
 cask "visual-studio-code"   # code editor
 cask "zed"                  # code editor
 
